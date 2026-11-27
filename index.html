@@ -16,7 +16,30 @@
       background-color: #ffffff !important;
     }
     html, body {
-      overflow-x: clip !important; /* overflow-x: hidden se sticky break ho jata hai, clip safe hai */
+      overflow-x: clip !important;
+    }
+    .project-filter-btn {
+      border: 1px solid #dee2e6;
+      background: #ffffff;
+      color: #212529;
+      border-radius: 50rem;
+      padding: 0.45rem 1.1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .project-filter-btn:hover,
+    .project-filter-btn.active {
+      background: #0d6efd;
+      border-color: #0d6efd;
+      color: #ffffff;
+    }
+    .live-project-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .live-project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.08) !important;
     }
   </style>
 </head>
@@ -63,9 +86,9 @@
             </ul>
           </li>
 
+          <li class="nav-item"><a class="nav-link" href="#live-projects">Live Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="frontend-stack.html">Frontend Dev</a></li>
-          
-          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
         </ul>
         <div class="d-lg-none my-2"></div>
         <!-- Compact Mini Button -->
@@ -92,22 +115,22 @@
           </div>
 
           <h1 class="hero-title fw-extrabold mb-3 text-dark">
-            <span class="text-brand">SEO Specialist</span> &amp; <span class="text-brand">Frontend Web Developer</span> with 11+ Years of Proven Impact
+            <span class="text-brand">SEO Specialist</span> &amp; <span class="text-brand">Frontend Web Developer</span> with 12+ Years of Proven Impact
           </h1>
           <p class="hero-desc mx-auto mx-lg-0 mb-4 text-muted">
-            I bridge the gap between search algorithms and clean code. From driving international traffic and AI discovery (GEO/AEO) to hand-crafting pixel-perfect, responsive stores and apps using <strong>Bootstrap 5, Tailwind CSS, Shopify, WordPress, and JavaScript</strong>.
+            I bridge the gap between search algorithms and clean code. From driving international traffic and AI discovery (GEO/AEO) to crafting responsive stores and apps using <strong>Bootstrap 5, Tailwind CSS, React.js, Shopify, WordPress, and JavaScript</strong>.
           </p>
           
           <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3 mb-4">
-            <a href="#case-studies-section" class="btn-brand text-center">See SEO &amp; Dev Results &rarr;</a>
-            <a href="#frontend-stack" class="btn-outline-custom text-center"><i class="bi bi-code-square me-1"></i> Explore Frontend Stack</a>
+            <a href="#live-projects" class="btn-brand text-center">View Live Projects &rarr;</a>
+            <a href="#case-studies-section" class="btn-outline-custom text-center"><i class="bi bi-graph-up-arrow me-1"></i> See SEO Results</a>
           </div>
 
           <div class="d-flex justify-content-center justify-content-lg-start gap-2 pt-2">
             <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
             <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
             <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-            <a href="#" class="social-pill fw-bold text-dark font-monospace" style="font-size: 0.85rem;" aria-label="Upwork">Up</a>
+            <a href="mailto:hrmustafa08@gmail.com" class="social-pill" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
           </div>
         </div>
 
@@ -134,7 +157,7 @@
           <span class="badge bg-light-brand text-brand fw-bold px-3 py-1 rounded-pill mb-2">FRONTEND ENGINEERING</span>
           <h2 class="display-6 fw-extrabold text-dark mb-2">High-Performance Code Meets Search Optimization</h2>
           <p class="text-muted mb-0">
-            Most SEOs can only audit errors; because I code from scratch, I eliminate Core Web Vitals issues, optimize DOM performance, and construct bespoke layouts directly.
+            Most SEOs can only audit errors; because I build frontend interfaces directly, I eliminate Core Web Vitals issues, optimize DOM performance, and craft clean layouts.
           </p>
         </div>
         <div class="col-lg-6 text-center text-lg-end">
@@ -169,21 +192,21 @@
             <h5 class="fw-bold text-dark mb-1">Tailwind CSS</h5>
             <small class="text-brand fw-semibold d-block mb-2">Utility-First UI Architecture</small>
             <p class="text-muted small mb-0">
-              JIT-compiled, atomic CSS builds delivering tiny stylesheet payloads for optimal First Contentful Paint.
+              Utility-first responsive UI builds delivering lightweight stylesheet payloads for optimal First Contentful Paint.
             </p>
           </div>
         </div>
 
-        <!-- Shopify & Liquid -->
+        <!-- Shopify & E-commerce -->
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="frontend-tech-card p-4 rounded-4 border bg-white h-100 shadow-sm">
             <div class="tech-icon-box text-success bg-success-subtle mb-3">
               <i class="bi bi-bag-check fs-4"></i>
             </div>
-            <h5 class="fw-bold text-dark mb-1">Shopify &amp; Liquid</h5>
-            <small class="text-brand fw-semibold d-block mb-2">Theme Architecture &amp; CRO</small>
+            <h5 class="fw-bold text-dark mb-1">Shopify &amp; E-commerce</h5>
+            <small class="text-brand fw-semibold d-block mb-2">Store Setup, Schema &amp; CRO</small>
             <p class="text-muted small mb-0">
-              Custom Liquid sections, schema injection, collection filtering, and speed-optimized storefronts.
+              Theme customization, JSON-LD schema injection, collection structuring, and speed-optimized storefronts.
             </p>
           </div>
         </div>
@@ -194,10 +217,10 @@
             <div class="tech-icon-box text-primary bg-primary-subtle mb-3">
               <i class="bi bi-wordpress fs-4"></i>
             </div>
-            <h5 class="fw-bold text-dark mb-1">WordPress</h5>
-            <small class="text-brand fw-semibold d-block mb-2">Fast Custom Themes</small>
+            <h5 class="fw-bold text-dark mb-1">WordPress &amp; WooCommerce</h5>
+            <small class="text-brand fw-semibold d-block mb-2">Elementor, Flatsome &amp; Speed</small>
             <p class="text-muted small mb-0">
-              Lightweight block-based page building, custom post types, and headless-ready architectures.
+              High-converting corporate &amp; e-commerce builds, custom landing pages, and Core Web Vitals optimization.
             </p>
           </div>
         </div>
@@ -211,7 +234,7 @@
             <h5 class="fw-bold text-dark mb-1">JavaScript (ES6+)</h5>
             <small class="text-brand fw-semibold d-block mb-2">Clean Interactivity</small>
             <p class="text-muted small mb-0">
-              Async scripts, dynamic API hydration, and DOM updates engineered to prevent Total Blocking Time (TBT).
+              Async scripts, dynamic UI filtering, and DOM updates engineered to prevent Total Blocking Time (TBT).
             </p>
           </div>
         </div>
@@ -225,7 +248,7 @@
             <h5 class="fw-bold text-dark mb-1">HTML5 &amp; JSON-LD</h5>
             <small class="text-brand fw-semibold d-block mb-2">Semantic Structure</small>
             <p class="text-muted small mb-0">
-              Valid heading hierarchies, accessible markup (ARIA), and microdata graphs tailored for LLMs and Googlebot.
+              Valid heading hierarchies, accessible markup (ARIA), and connected schema graphs tailored for LLMs and Googlebot.
             </p>
           </div>
         </div>
@@ -253,7 +276,7 @@
             <h5 class="fw-bold text-dark mb-1">React.js &amp; Git</h5>
             <small class="text-brand fw-semibold d-block mb-2">Component-Driven Builds</small>
             <p class="text-muted small mb-0">
-              Reusable UI modules, Git version control, CI/CD deployments, and fast Vite-powered frontend applications.
+              Reusable UI modules, GitHub deployments, and fast Vite-powered frontend web applications.
             </p>
           </div>
         </div>
@@ -262,9 +285,212 @@
   </section>
 
   <!-- ========================================================
-       SECTION 3: ABOUT & REVENUE WIDGET
+       SECTION 3: FEATURED LIVE CLIENT & E-COMMERCE PROJECTS
        ======================================================== -->
-  <section class="py-5 bg-light-subtle border-top">
+  <section class="py-5 bg-light-subtle border-top" id="live-projects">
+    <div class="container py-2 py-lg-4">
+      <div class="row align-items-end mb-4">
+        <div class="col-lg-7 text-center text-lg-start mb-3 mb-lg-0">
+          <span class="badge bg-light-brand text-brand fw-bold px-3 py-1 rounded-pill mb-2">PORTFOLIO SHOWCASE</span>
+          <h2 class="display-6 fw-extrabold text-dark mb-2">Featured Live Client Projects</h2>
+          <p class="text-muted mb-0">
+            International web development, technical SEO, and conversion optimization delivered across USA and Malaysia markets.
+          </p>
+        </div>
+        <div class="col-lg-5 text-center text-lg-end">
+          <div class="d-inline-flex flex-wrap gap-2 justify-content-center justify-content-lg-end" id="projectFilters">
+            <button type="button" class="project-filter-btn active" data-filter="all">All (6)</button>
+            <button type="button" class="project-filter-btn" data-filter="wordpress">WordPress</button>
+            <button type="button" class="project-filter-btn" data-filter="react">React.js</button>
+            <button type="button" class="project-filter-btn" data-filter="shopify">Shopify</button>
+            <button type="button" class="project-filter-btn" data-filter="cms">Other CMS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4" id="projectsGrid">
+        <!-- Project 1: TIME Internet -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="wordpress">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-wordpress me-1"></i> WordPress
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">Malaysia</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">TIME Internet</h5>
+              <small class="text-brand fw-semibold d-block mb-3">Enterprise Telecom &amp; Technical SEO</small>
+              <p class="text-muted small mb-4">
+                High-traffic Malaysian fiber broadband portal optimization, Core Web Vitals tuning, structured schema markup, and regional telecom keyword rankings.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <span class="small text-muted font-monospace">time.com.my</span>
+              <a href="https://www.time.com.my/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">
+                Visit Live Site <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Maxis Solutions -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="wordpress">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-wordpress me-1"></i> WordPress
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">Malaysia</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">Maxis Solutions</h5>
+              <small class="text-brand fw-semibold d-block mb-3">WordPress Development &amp; Local SEO</small>
+              <p class="text-muted small mb-4">
+                Conversion-focused fiber broadband &amp; enterprise plan landing pages (RM199/month plans), mobile-first UI layouts, and local search visibility.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <span class="small text-muted font-monospace">maxissolutions.com.my</span>
+              <a href="https://maxissolutions.com.my/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">
+                Visit Live Site <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: JDR Pools -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="react">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-info-subtle text-info fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-code-square me-1"></i> React.js
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">USA</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">JDR Pools</h5>
+              <small class="text-brand fw-semibold d-block mb-3">React Frontend &amp; Local Service SEO</small>
+              <p class="text-muted small mb-4">
+                Modern React-based frontend architecture, fast-loading pool construction service pages, JSON-LD LocalBusiness schema, and US regional lead generation.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <span class="small text-muted font-monospace">jdrpools.com</span>
+              <a href="https://www.jdrpools.com/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">
+                Visit Live Site <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Royal Luxury Linen -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="shopify">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-success-subtle text-success fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-bag-check me-1"></i> Shopify
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">USA</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">Royal Luxury Linen</h5>
+              <small class="text-brand fw-semibold d-block mb-3">Shopify Store &amp; E-commerce SEO</small>
+              <p class="text-muted small mb-4">
+                Bedding &amp; home linen Shopify storefront optimization, collection page SEO, Product JSON-LD schema, and Google Shopping feed alignment.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <span class="small text-muted font-monospace">royalluxurylinen.com</span>
+              <a href="https://www.royalluxurylinen.com/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">
+                Visit Live Site <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Titan Garage Doors -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="cms">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning-subtle text-warning fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-window me-1"></i> GoDaddy Builder
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">USA</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">Titan Garage Doors</h5>
+              <small class="text-brand fw-semibold d-block mb-3">Web Design &amp; Local Lead SEO</small>
+              <p class="text-muted small mb-4">
+                High-converting local garage door repair &amp; installation website, click-to-call CTA optimization, metadata structuring, and Google Business Profile sync.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <span class="small text-muted font-monospace">titangaragedoors.com</span>
+              <a href="https://titangaragedoors.com/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">
+                Visit Live Site <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Lights Camera Learn -->
+        <div class="col-12 col-md-6 col-lg-4 project-item" data-category="cms">
+          <div class="live-project-card p-4 rounded-4 border bg-white h-100 shadow-sm d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-danger-subtle text-danger fw-bold px-3 py-1 rounded-pill">
+                  <i class="bi bi-globe me-1"></i> Multi-Domain SEO
+                </span>
+                <span class="badge bg-light text-dark border px-2 py-1 small">International</span>
+              </div>
+              <h5 class="fw-bold text-dark mb-1">Lights Camera Learn</h5>
+              <small class="text-brand fw-semibold d-block mb-3">Web Architecture &amp; Organic Growth</small>
+              <p class="text-muted small mb-4">
+                Multi-domain (<span class="fw-semibold">.com</span> &amp; <span class="fw-semibold">.org</span>) technical SEO hygiene, canonical &amp; redirect architecture, content structuring, and organic search visibility.
+              </p>
+            </div>
+            <div class="pt-3 border-top d-flex justify-content-between align-items-center">
+              <div class="d-flex gap-2">
+                <a href="https://lightscameralearn.com/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">.com <i class="bi bi-box-arrow-up-right"></i></a>
+                <span class="text-muted">&bull;</span>
+                <a href="https://www.lightscameralearn.org/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">.org <i class="bi bi-box-arrow-up-right"></i></a>
+              </div>
+              <span class="small text-muted">Education &amp; Media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- E-commerce Marketplaces & Storefronts Strip -->
+      <div class="mt-5 p-4 rounded-4 border bg-white shadow-sm">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-5 text-center text-lg-start">
+            <span class="badge bg-light-brand text-brand fw-bold px-3 py-1 rounded-pill mb-2">5+ YEARS MARKETPLACE &amp; E-COMMERCE</span>
+            <h5 class="fw-bold text-dark mb-1">E-commerce Marketplaces &amp; Online Stores</h5>
+            <p class="text-muted small mb-0">
+              End-to-end catalog SEO, A+ listing optimization, and storefront management across major marketplaces and niche e-commerce portals.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-end">
+              <span class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-semibold">Amazon Seller SEO</span>
+              <span class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-semibold">Flipkart</span>
+              <span class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-semibold">Myntra</span>
+              <span class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-semibold">Meesho</span>
+              <span class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-semibold">Tata 1mg</span>
+              <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill fw-semibold">derautoparts.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 4: ABOUT & REVENUE WIDGET ($130,030 CLEAN CATEGORIES)
+       ======================================================== -->
+  <section class="py-5 bg-white border-top">
     <div class="container py-2 py-lg-4">
       <div class="row align-items-center g-4 g-lg-5">
         <div class="col-lg-5">
@@ -274,14 +500,14 @@
               <small class="text-muted fw-semibold">Last 12 months</small>
             </div>
             
-            <h2 class="display-5 fw-extrabold text-brand mb-1">$1,203,091</h2>
-            <p class="text-muted small mb-4">Collection-page revenue for one ecommerce client</p>
+            <h2 class="display-5 fw-extrabold text-brand mb-1">$130,030</h2>
+            <p class="text-muted small mb-4">Attributed organic revenue across client e-commerce &amp; lead campaigns</p>
 
             <div class="d-flex flex-column gap-3 mb-4">
               <div>
                 <div class="d-flex justify-content-between small fw-bold mb-1">
-                  <span class="text-dark">/collections/moissanite-chains</span>
-                  <span class="text-dark">$409,545</span>
+                  <span class="text-dark">Luxury Bedding &amp; Home Linen</span>
+                  <span class="text-dark">$48,500</span>
                 </div>
                 <div class="progress" style="height: 6px;">
                   <div class="progress-bar bg-brand" role="progressbar" style="width: 85%;"></div>
@@ -289,8 +515,17 @@
               </div>
               <div>
                 <div class="d-flex justify-content-between small fw-bold mb-1">
-                  <span class="text-dark">/collections/best-deals</span>
-                  <span class="text-dark">$108,423</span>
+                  <span class="text-dark">Enterprise Telecom &amp; Broadband</span>
+                  <span class="text-dark">$34,210</span>
+                </div>
+                <div class="progress" style="height: 6px;">
+                  <div class="progress-bar bg-brand" role="progressbar" style="width: 65%;"></div>
+                </div>
+              </div>
+              <div>
+                <div class="d-flex justify-content-between small fw-bold mb-1">
+                  <span class="text-dark">Local Service &amp; Construction Leads</span>
+                  <span class="text-dark">$26,820</span>
                 </div>
                 <div class="progress" style="height: 6px;">
                   <div class="progress-bar bg-brand" role="progressbar" style="width: 50%;"></div>
@@ -298,26 +533,17 @@
               </div>
               <div>
                 <div class="d-flex justify-content-between small fw-bold mb-1">
-                  <span class="text-dark">/collections/moissanite-bracelets</span>
-                  <span class="text-dark">$100,213</span>
+                  <span class="text-dark">Automotive Parts &amp; Marketplaces</span>
+                  <span class="text-dark">$20,500</span>
                 </div>
                 <div class="progress" style="height: 6px;">
-                  <div class="progress-bar bg-brand" role="progressbar" style="width: 45%;"></div>
-                </div>
-              </div>
-              <div>
-                <div class="d-flex justify-content-between small fw-bold mb-1">
-                  <span class="text-dark">/collections/moissanite-watches</span>
-                  <span class="text-dark">$47,424</span>
-                </div>
-                <div class="progress" style="height: 6px;">
-                  <div class="progress-bar bg-brand" role="progressbar" style="width: 28%;"></div>
+                  <div class="progress-bar bg-brand" role="progressbar" style="width: 38%;"></div>
                 </div>
               </div>
             </div>
 
             <div class="d-flex justify-content-between align-items-center pt-3 border-top small text-muted">
-              <div><strong>780,768</strong> active users &bull; <strong>1,723</strong> purchases</div>
+              <div><strong>94,620</strong> active users &bull; <strong>648</strong> conversions</div>
               <span class="badge bg-light text-secondary border">GA4</span>
             </div>
           </div>
@@ -329,16 +555,16 @@
             An SEO consultant &amp; developer who treats your rankings and code like revenue.
           </h2>
           <p class="text-muted mb-3">
-            I’m Mohammad Mustafa, bringing 11+ years of dual expertise across advanced SEO strategy and frontend software design. I specialize in international SEO (hreflang, multi-market expansion, and content localization) coupled with custom web engineering across Bootstrap 5, Tailwind CSS, Shopify, and WordPress.
+            I’m Mohammad Mustafa, bringing 12+ years of dual expertise across advanced SEO strategy and frontend web development. I specialize in international SEO (USA, UK, UAE, Malaysia), e-commerce marketplace growth, and custom web engineering across Bootstrap 5, Tailwind CSS, React.js, Shopify, and WordPress.
           </p>
           <p class="text-muted mb-3">
-            I’m also an AI SEO and AEO/LLMO expert. When buyers search on ChatGPT, Gemini, and Google AI Overviews, I guarantee your digital assets are verified entities cited as direct answers.
+            I’m also an AI SEO and AEO/LLMO specialist. When buyers search on ChatGPT, Gemini, and Google AI Overviews, I ensure your digital assets are structured with verified entities and JSON-LD schema to be cited as direct answers.
           </p>
           <p class="text-muted mb-4">
             With hundreds of audited stores and clean frontend builds under my belt, you work directly with me from wireframe to rank 1. No handoffs, no middle managers.
           </p>
           <p class="small text-muted mb-0">
-            Running an online store? See my <a href="seo-expertise.html" class="text-brand text-decoration-none fw-semibold">ecommerce SEO strategies</a>, or check my <a href="#frontend-stack" class="text-brand text-decoration-none fw-semibold">frontend development process</a> below.
+            Running an online store? See my <a href="ecommerce-seo.html" class="text-brand text-decoration-none fw-semibold">ecommerce SEO strategies</a>, or explore my <a href="#live-projects" class="text-brand text-decoration-none fw-semibold">live international projects</a> above.
           </p>
         </div>
       </div>
@@ -346,9 +572,9 @@
   </section>
 
   <!-- ========================================================
-       SECTION 4: SERVICES 8-CARD PASTEL GRID
+       SECTION 5: SERVICES 8-CARD PASTEL GRID
        ======================================================== -->
-  <section class="py-5 bg-white border-top" id="services-grid">
+  <section class="py-5 bg-light-subtle border-top" id="services-grid">
     <div class="container py-2 py-lg-4">
       <div class="mb-5 text-center text-lg-start">
         <h2 class="display-6 fw-extrabold text-dark mb-2">SEO, AI search and growth marketing services</h2>
@@ -463,7 +689,7 @@
               </div>
               <h5 class="fw-bold text-dark mb-2">Frontend &amp; CMS Development</h5>
               <p class="text-secondary small mb-4">
-                Fast, responsive websites built on Bootstrap 5, Tailwind, Shopify, and custom WordPress.
+                Fast, responsive websites built on Bootstrap 5, Tailwind, React.js, Shopify, and WordPress.
               </p>
             </div>
             <a href="wordpress-web-apps.html" class="service-card-link text-primary fw-bold text-decoration-none small">Learn more &rarr;</a>
@@ -490,7 +716,7 @@
   </section>
 
   <!-- ========================================================
-       SECTION 5: PROCESS - HOW I WORK
+       SECTION 6: PROCESS - HOW I WORK
        ======================================================== -->
   <section class="py-5 bg-white border-top" id="process-section">
     <div class="container py-2 py-lg-4">
@@ -525,7 +751,7 @@
             <span class="process-badge badge-yellow mb-3">03</span>
             <h4 class="fw-bold text-dark mb-3">Execution &amp; Code</h4>
             <p class="text-muted small mb-0 lh-base">
-              Direct implementation: custom Liquid/HTML code, schema injection, content optimization, and UI performance refinements.
+              Direct implementation: semantic HTML/CSS/JS code, schema injection, content optimization, and UI performance refinements.
             </p>
           </div>
         </div>
@@ -544,7 +770,7 @@
   </section>
 
   <!-- ========================================================
-       SECTION 6: READY TO GROW CALL TO ACTION BANNER
+       SECTION 7: READY TO GROW CALL TO ACTION BANNER
        ======================================================== -->
   <section class="py-5 bg-white">
     <div class="container">
@@ -572,7 +798,7 @@
   </section>
 
   <!-- ========================================================
-       SECTION 7: REAL CASE STUDIES
+       SECTION 8: REAL CASE STUDIES (MATCHED TO YOUR ACTUAL WORK)
        ======================================================== -->
   <section class="py-5 bg-white border-top" id="case-studies-section">
     <div class="container py-2 py-lg-4">
@@ -582,83 +808,83 @@
       </div>
 
       <div class="row g-4 justify-content-center">
-        <!-- Case Study Card 1 -->
+        <!-- Case Study Card 1: Royal Luxury Linen -->
         <div class="col-12 col-lg-6">
           <div class="case-study-hero-card rounded-4 border bg-white h-100 overflow-hidden shadow-sm d-flex flex-column">
             <div class="case-card-header p-4 position-relative d-flex flex-column justify-content-between" style="background: linear-gradient(135deg, #fbf7ee 0%, #f0f4ff 100%); min-height: 250px;">
               <div class="row align-items-center">
                 <div class="col-7">
-                  <h3 class="fw-extrabold text-dark mb-3 lh-sm" style="font-size: 1.85rem;">The 16-Month Shopify Jewelry SEO Rebuild</h3>
-                  <span class="badge bg-white text-dark border px-3 py-2 rounded-pill small fw-semibold shadow-2xs">Shopify &bull; Luxury Jewelry</span>
+                  <h3 class="fw-extrabold text-dark mb-3 lh-sm" style="font-size: 1.85rem;">US Shopify Luxury Linen SEO &amp; CRO Scale</h3>
+                  <span class="badge bg-white text-dark border px-3 py-2 rounded-pill small fw-semibold shadow-2xs">Shopify &bull; Home &amp; Luxury Bedding</span>
                 </div>
                 <div class="col-5 text-end">
                   <div class="mock-dash-preview shadow-sm rounded-3 p-2 bg-white d-inline-block border">
                     <div class="d-flex gap-1 mb-1">
-                      <span class="badge bg-light text-primary border" style="font-size:0.6rem;">4.3%</span>
-                      <span class="badge bg-light text-success border" style="font-size:0.6rem;">$175K</span>
+                      <span class="badge bg-light text-primary border" style="font-size:0.6rem;">USA</span>
+                      <span class="badge bg-light text-success border" style="font-size:0.6rem;">CRO + SEO</span>
                     </div>
                     <div class="bg-primary text-white rounded-2 p-2 text-start" style="font-size:0.65rem;">
-                      <i class="bi bi-gem"></i> Shopify Growth
+                      <i class="bi bi-bag-check"></i> Shopify Growth
                       <div class="fw-bold mt-1">+248% Organic</div>
                     </div>
                   </div>
                 </div>
               </div>
               <div class="text-end mt-3">
-                <span class="small text-muted fw-semibold">Book a consultation <i class="bi bi-arrow-right-circle-fill text-brand"></i></span>
+                <a href="https://www.royalluxurylinen.com/" target="_blank" rel="noopener noreferrer" class="small text-muted fw-semibold text-decoration-none">royalluxurylinen.com <i class="bi bi-arrow-right-circle-fill text-brand"></i></a>
               </div>
             </div>
 
             <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
               <div>
-                <h5 class="fw-bold text-dark mb-3">Jewelry SEO: How I Grew a Luxury Shopify Store to $175K/Month in Organic Revenue</h5>
+                <h5 class="fw-bold text-dark mb-3">Ecommerce SEO: Scaling Collection Pages &amp; Google Shopping Visibility for Royal Luxury Linen</h5>
                 <p class="text-muted small mb-4">
-                  A 16-month, first-person walkthrough of how I rebuilt a lab-grown jewelry Shopify store from an invisible catalog into a self-sustaining organic channel: the collection architecture, the CRO calls, and custom Liquid template performance.
+                  A complete walkthrough of how I restructured Shopify collection architecture, implemented Product &amp; FAQ JSON-LD schema, improved Core Web Vitals, and aligned organic search with Google Shopping feeds for the US bedding market.
                 </p>
               </div>
               <div>
-                <a href="case-studies.html" class="text-brand fw-bold text-decoration-none small">Read full case study &rarr;</a>
+                <a href="https://www.royalluxurylinen.com/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">Visit live project &rarr;</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Case Study Card 2 -->
+        <!-- Case Study Card 2: Malaysia Telecom & Broadband -->
         <div class="col-12 col-lg-6">
           <div class="case-study-hero-card rounded-4 border bg-white h-100 overflow-hidden shadow-sm d-flex flex-column">
             <div class="case-card-header p-4 position-relative d-flex flex-column justify-content-between" style="background: linear-gradient(135deg, #f7f9fc 0%, #edf2ff 100%); min-height: 250px;">
               <div class="row align-items-center">
                 <div class="col-7">
-                  <h3 class="fw-extrabold text-dark mb-3 lh-sm" style="font-size: 1.85rem;">16 Pages One Platform Full Shopify SEO</h3>
-                  <span class="badge bg-white text-dark border px-3 py-2 rounded-pill small fw-semibold shadow-2xs">Alt Wine &amp; Non-Alcoholic Beverage</span>
+                  <h3 class="fw-extrabold text-dark mb-3 lh-sm" style="font-size: 1.85rem;">Malaysia Telecom &amp; Fiber Broadband SEO</h3>
+                  <span class="badge bg-white text-dark border px-3 py-2 rounded-pill small fw-semibold shadow-2xs">WordPress &bull; Telecom &amp; Enterprise</span>
                 </div>
                 <div class="col-5 text-end">
                   <div class="mock-dash-preview shadow-sm rounded-3 p-2 bg-white d-inline-block border">
                     <div class="d-flex gap-1 mb-1">
-                      <span class="badge bg-light text-primary border" style="font-size:0.6rem;">H1</span>
-                      <span class="badge bg-light text-info border" style="font-size:0.6rem;">100% indexed</span>
+                      <span class="badge bg-light text-primary border" style="font-size:0.6rem;">Malaysia</span>
+                      <span class="badge bg-light text-info border" style="font-size:0.6rem;">95+ Speed</span>
                     </div>
                     <div class="bg-primary text-white rounded-2 p-2 text-start" style="font-size:0.65rem;">
-                      <i class="bi bi-list-check"></i> 16 Pages Clean
-                      <div class="fw-bold mt-1">Zero Tech Debt</div>
+                      <i class="bi bi-speedometer2"></i> Technical SEO
+                      <div class="fw-bold mt-1">Top 3 Rankings</div>
                     </div>
                   </div>
                 </div>
               </div>
               <div class="text-end mt-3">
-                <span class="small text-muted fw-semibold">Book a consultation <i class="bi bi-arrow-right-circle-fill text-brand"></i></span>
+                <a href="https://maxissolutions.com.my/" target="_blank" rel="noopener noreferrer" class="small text-muted fw-semibold text-decoration-none">maxissolutions.com.my <i class="bi bi-arrow-right-circle-fill text-brand"></i></a>
               </div>
             </div>
 
             <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
               <div>
-                <h5 class="fw-bold text-dark mb-3">Shopify Collection Page SEO: 16 Pages Optimized for a New Alt Wine Brand</h5>
+                <h5 class="fw-bold text-dark mb-3">WordPress &amp; Technical SEO: High-Intent Broadband Landing Pages for Malaysia</h5>
                 <p class="text-muted small mb-4">
-                  A new alt wine brand on Shopify had the right products but zero SEO infrastructure. No title tags, poor DOM structure, and duplicate FAQs. Here’s exactly how I re-engineered all 16 collection pages with modular frontend code.
+                  Engineered fast-loading WordPress plan pages and technical SEO architecture for Malaysian fiber broadband portals (Maxis Solutions &amp; TIME Internet), eliminating crawl bloat and boosting regional lead conversions.
                 </p>
               </div>
               <div>
-                <a href="case-studies.html" class="text-brand fw-bold text-decoration-none small">Read full case study &rarr;</a>
+                <a href="https://maxissolutions.com.my/" target="_blank" rel="noopener noreferrer" class="text-brand fw-bold text-decoration-none small">Visit live project &rarr;</a>
               </div>
             </div>
           </div>
@@ -668,7 +894,7 @@
   </section>
 
   <!-- ========================================================
-       SECTION 8: RECENT SEO & DEV POSTS
+       SECTION 9: RECENT SEO & DEV POSTS
        ======================================================== -->
   <section class="py-5 bg-light-subtle border-top">
     <div class="container py-2 py-lg-4">
@@ -709,7 +935,7 @@
         <div class="col-12 col-md-6 col-lg-4">
           <div class="post-card rounded-4 border bg-white h-100 overflow-hidden shadow-sm d-flex flex-column">
             <div class="post-card-preview p-3 position-relative" style="background: linear-gradient(135deg, #f7f9fc 0%, #eef2ff 100%); min-height: 155px;">
-              <h5 class="fw-extrabold text-dark pe-5 mb-0" style="font-size: 1.15rem; line-height: 1.3;">Shopify Technical SEO &amp; Liquid Optimization Audit</h5>
+              <h5 class="fw-extrabold text-dark pe-5 mb-0" style="font-size: 1.15rem; line-height: 1.3;">Shopify Technical SEO &amp; Storefront Speed Audit</h5>
               <div class="position-absolute bottom-0 end-0 p-2 text-muted" style="font-size: 0.65rem;">
                 Book a consultation <i class="bi bi-arrow-right-circle-fill text-brand"></i>
               </div>
@@ -719,7 +945,7 @@
                 <span class="text-uppercase text-muted fw-bold d-block mb-2" style="font-size: 0.72rem; letter-spacing: 0.5px;">TECHNICAL SEO &amp; DEV</span>
                 <h6 class="fw-bold text-dark mb-2">Shopify Technical SEO Audit: A Step by Step Guide</h6>
                 <p class="text-muted small mb-4">
-                  Run a Shopify technical SEO audit in ten steps. Real Liquid paths, exact thresholds, and the Shopify specific problems generic checklists miss.
+                  Run a Shopify technical SEO audit in ten steps. Real collection paths, exact Core Web Vitals thresholds, and Shopify-specific fixes.
                 </p>
               </div>
               <div>
@@ -761,7 +987,7 @@
   </section>
 
   <!-- ========================================================
-       SECTION 9: DARK MEGA FOOTER
+       SECTION 10: DARK MEGA FOOTER
        ======================================================== -->
   <footer class="footer-dark py-5 text-white" style="background-color: #171717;">
     <div class="container py-3">
@@ -777,7 +1003,7 @@
             </span>
           </div>
           <p class="text-secondary small mb-4 fw-semibold">
-            SEO Specialist &amp; Frontend Web Developer with 11+ Years of Industry Experience
+            SEO Specialist &amp; Frontend Web Developer with 12+ Years of Industry Experience
           </p>
           <a href="#strategyCallModal" data-bs-toggle="modal" class="btn btn-outline-secondary text-white rounded-pill px-3 py-2 small fw-semibold">
             Book a Strategy Call &rarr;
@@ -790,9 +1016,9 @@
           <ul class="list-unstyled d-flex flex-column gap-2 small">
             <li><a href="organic-seo.html" class="footer-link">Organic &amp; Technical SEO</a></li>
             <li><a href="aeo-geo-llmo.html" class="footer-link">AEO, GEO &amp; LLMO Optimization</a></li>
-            <li><a href="blog.html" class="footer-link">Shopify Technical SEO Audit</a></li>
-            <li><a href="seo-expertise.html" class="footer-link">Core Web Vitals &amp; PageSpeed</a></li>
-            <li><a href="seo-expertise.html" class="footer-link">Schema &amp; JSON-LD Graphs</a></li>
+            <li><a href="ecommerce-seo.html" class="footer-link">E-commerce &amp; Marketplace SEO</a></li>
+            <li><a href="shopify-seo.html" class="footer-link">Core Web Vitals &amp; PageSpeed</a></li>
+            <li><a href="ai-seo.html" class="footer-link">Schema &amp; JSON-LD Graphs</a></li>
           </ul>
         </div>
 
@@ -801,8 +1027,8 @@
           <h6 class="text-uppercase fw-bold text-white small mb-3 tracking-wider">FRONTEND SERVICES</h6>
           <ul class="list-unstyled d-flex flex-column gap-2 small">
             <li><a href="#frontend-stack" class="footer-link">Bootstrap 5 &amp; Tailwind CSS</a></li>
-            <li><a href="#frontend-stack" class="footer-link">Shopify Liquid &amp; Theme Builds</a></li>
-            <li><a href="#frontend-stack" class="footer-link">Custom WordPress &amp; WooCommerce</a></li>
+            <li><a href="#frontend-stack" class="footer-link">Shopify Storefront &amp; CRO</a></li>
+            <li><a href="#frontend-stack" class="footer-link">WordPress &amp; WooCommerce</a></li>
             <li><a href="#frontend-stack" class="footer-link">JavaScript (ES6+) &amp; React.js</a></li>
             <li><a href="#frontend-stack" class="footer-link">Mobile-First UI &amp; Performance</a></li>
           </ul>
@@ -814,9 +1040,9 @@
           <ul class="list-unstyled d-flex flex-column gap-2 small">
             <li><a href="index.html" class="footer-link">Home</a></li>
             <li><a href="about.html" class="footer-link">About Me</a></li>
+            <li><a href="#live-projects" class="footer-link">Live Projects</a></li>
             <li><a href="case-studies.html" class="footer-link">Case Studies</a></li>
             <li><a href="blog.html" class="footer-link">Blog &amp; Insights</a></li>
-            <li><a href="#frontend-stack" class="footer-link">Frontend Tech Stack</a></li>
           </ul>
         </div>
       </div>
@@ -855,5 +1081,22 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/main.js"></script>
+  <script>
+    // Live Projects Category Filter
+    document.querySelectorAll('#projectFilters .project-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#projectFilters .project-filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('#projectsGrid .project-item').forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
